@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora SMP | The Ultimate Minecraft Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-wrapper">
+        <div class="mesh-gradient"></div>
+        <div id="particles-js"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">
+            <img src="file_000000009b90722fa79dd8e5c9b6238f.png" alt="Aurora Logo">
+            <span>AURORA<span class="text-gradient">SMP</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#playstyles">Paths</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#store">Store</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn-discord" onclick="window.open('https://discord.gg/tnDdRcDRU6', '_blank')">
+                <i class="fab fa-discord"></i> JOIN DISCORD
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge pulse-anim"><i class="fas fa-fire"></i> SEASON 1 GRAND OPENING</div>
+            <h1 class="hero-title">Forge Your Legacy In <br><span class="text-gradient dynamic-text">Aurora SMP.</span></h1>
+            <p class="hero-subtitle">The ultimate Minecraft survival experience. Build your empire, master the economy, and dominate the PvP arenas.</p>
+            
+            <div class="hero-actions">
+                <div class="ip-widget" onclick="copyIP()" data-tilt data-tilt-scale="1.05">
+                    <div class="ip-widget-left">
+                        <i class="fas fa-gamepad"></i>
+                        <div class="ip-info">
+                            <span class="ip-label">CLICK TO PLAY</span>
+                            <span class="ip-address" id="server-ip">play.aurorasmp.net</span>
+                        </div>
+                    </div>
+                    <div class="ip-widget-right">
+                        <i class="fas fa-copy"></i>
+                    </div>
+                </div>
+                <a href="#store" class="btn-outline-glow">Explore Store</a>
+            </div>
+        </div>
+
+        <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+            <div class="portal-container" data-tilt data-tilt-max="15">
+                <div class="portal-ring ring-1"></div>
+                <div class="portal-ring ring-2"></div>
+                <div class="portal-core">
+                    <img src="file_000000009b90722fa79dd8e5c9b6238f.png" alt="Core" class="floating-core">
+                </div>
+                
+                <div class="floating-stat stat-1">
+                    <i class="fas fa-server text-gradient"></i>
+                    <span>24/7</span>
+                    <small>Uptime</small>
+                </div>
+                <div class="floating-stat stat-2">
+                    <i class="fas fa-rocket text-gradient"></i>
+                    <span>ZERO</span>
+                    <small>Lag Spikes</small>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="playstyles" class="playstyles-section">
+        <div class="section-header center" data-aos="fade-up">
+            <h2 class="mega-title">MASTER YOUR <span class="text-gradient">PATH</span></h2>
+            <p>Play your way. Whether you love building, fighting, or trading, Aurora is built for you.</p>
+        </div>
+        
+        <div class="path-cards">
+            <div class="path-card glass-card" data-aos="fade-up" data-tilt data-tilt-max="10">
+                <div class="path-icon"><i class="fas fa-hammer"></i></div>
+                <h3>The Architect</h3>
+                <p>Claim vast amounts of land securely. Build massive empires without the fear of griefing. Access hundreds of custom decorative blocks to make your builds unique.</p>
+            </div>
+
+            <div class="path-card glass-card" data-aos="fade-up" data-aos-delay="150" data-tilt data-tilt-max="10">
+                <div class="path-icon" style="color: #ff3366;"><i class="fas fa-khanda"></i></div>
+                <h3>The Gladiator</h3>
+                <p>Enter our custom PvP arenas. Climb the competitive Elo ladder, participate in weekly PvP tournaments, and earn exclusive cosmetics to strike fear into your enemies.</p>
+            </div>
+
+            <div class="path-card glass-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="10">
+                <div class="path-icon" style="color: #FFD700;"><i class="fas fa-coins"></i></div>
+                <h3>The Merchant</h3>
+                <p>Play the dynamic stock market where item prices fluctuate based on real player demand. Set up your own auction house listings and become the richest on the server.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="bento-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Next-Gen <span class="text-gradient">Mechanics</span></h2>
+            <p>We've completely rewritten what's possible in Vanilla Minecraft.</p>
+        </div>
+        
+        <div class="bento-grid">
+            <div class="bento-item wide glass-card feature-glow" data-aos="fade-up" data-aos-delay="100">
+                <div class="bento-content">
+                    <div class="icon-wrap"><i class="fas fa-chart-line"></i></div>
+                    <h3>Dynamic Economy</h3>
+                    <p>Prices fluctuate automatically based on supply and demand. Become a billionaire by manipulating the market.</p>
+                </div>
+            </div>
+
+            <div class="bento-item glass-card feature-glow" data-aos="fade-up" data-aos-delay="200">
+                <div class="bento-content">
+                    <div class="icon-wrap"><i class="fas fa-dragon"></i></div>
+                    <h3>World Bosses</h3>
+                    <p>Team up to defeat massive custom bosses spawning every weekend.</p>
+                </div>
+            </div>
+
+            <div class="bento-item glass-card feature-glow" data-aos="fade-up" data-aos-delay="300">
+                <div class="bento-content">
+                    <div class="icon-wrap"><i class="fas fa-mask"></i></div>
+                    <h3>Custom Enchants</h3>
+                    <p>Over 100+ new balanced enchantments.</p>
+                </div>
+            </div>
+
+            <div class="bento-item tall glass-card feature-glow" data-aos="fade-up" data-aos-delay="100">
+                <div class="bento-content">
+                    <div class="icon-wrap"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Land Protection</h3>
+                    <p>Claim your territory using our custom protection system. Keep your builds, items, and pets completely safe from griefers.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Grief Prevention</li>
+                        <li><i class="fas fa-check"></i> Trust System</li>
+                        <li><i class="fas fa-check"></i> Border Visuals</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bento-item wide glass-card feature-glow" data-aos="fade-up" data-aos-delay="200">
+                <div class="bento-content">
+                    <div class="icon-wrap"><i class="fas fa-gem"></i></div>
+                    <h3>Cosmetic Engine</h3>
+                    <p>Show off with fully custom 3D models, wings, pets, and chat tags without needing any client-side mods.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap" class="roadmap-section">
+        <div class="section-header center" data-aos="fade-up">
+            <h2>DEVELOPMENT <span class="text-gradient">ROADMAP</span></h2>
+            <p>We are constantly evolving. See where we've been and where we're going.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item current" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-dot active"><i class="fas fa-fire"></i></div>
+                <div class="timeline-content glass-card featured-timeline">
+                    <span class="timeline-date">Season 1 (Current)</span>
+                    <h3>The Grand Opening</h3>
+                    <p>The official launch of Aurora SMP. Core survival mechanics, dynamic economy, land claiming, and custom items are now live.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-dot"><i class="fas fa-spinner"></i></div>
+                <div class="timeline-content glass-card">
+                    <span class="timeline-date">Update 1.1</span>
+                    <h3>The Economy Expansion</h3>
+                    <p>Upcoming additions to the player-driven market, including physical player shops at spawn and new trade routes.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="timeline-dot"><i class="fas fa-lock"></i></div>
+                <div class="timeline-content glass-card locked">
+                    <span class="timeline-date">Season 2</span>
+                    <h3>The PvP Arena</h3>
+                    <p>A massive update focusing on competitive play, ranked duels, and server-wide tournaments.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="timeline-dot"><i class="fas fa-lock"></i></div>
+                <div class="timeline-content glass-card locked">
+                    <span class="timeline-date">Season 3</span>
+                    <h3>Dungeons & Bosses</h3>
+                    <p>Classified. An expansion to the endgame PvE experience featuring custom dimensions and world bosses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="store" class="store-section">
+        <div class="store-bg-glow"></div>
+        <div class="section-header center" data-aos="fade-up">
+            <h2 class="mega-title">UNLOCK YOUR <span class="text-gradient">POWER</span></h2>
+            <p>Support the server development and get insane perks instantly.</p>
+        </div>
+        
+        <div class="ranks-container">
+            <div class="rank-card glass-card" style="--rank-color: #fca5a5;" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Unicorn</div>
+                <div class="rank-price">₹100</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Custom Prefix</li>
+                    <li><i class="fas fa-check"></i> 1x Daily Key</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="rank-card glass-card" style="--rank-color: #60a5fa;" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Kraken</div>
+                <div class="rank-price">₹200</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Kraken Kit</li>
+                    <li><i class="fas fa-check"></i> 2x Daily Keys</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="rank-card glass-card" style="--rank-color: #c084fc;" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Griffin</div>
+                <div class="rank-price">₹300</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Flight Access</li>
+                    <li><i class="fas fa-check"></i> Custom Nickname</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="rank-card glass-card featured" style="--rank-color: #4ade80;" data-aos="fade-up" data-aos-delay="400" data-tilt data-tilt-scale="1.1">
+                <div class="glow-border"></div>
+                <div class="popular-badge"><i class="fas fa-star"></i> BEST VALUE</div>
+                <div class="rank-name">Cobra</div>
+                <div class="rank-price">₹400</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Poison Aura</li>
+                    <li><i class="fas fa-check"></i> Cobra Kit</li>
+                    <li><i class="fas fa-check"></i> 5x Daily Keys</li>
+                </ul>
+                <button class="btn-buy btn-buy-featured">Purchase <i class="fas fa-bolt"></i></button>
+            </div>
+
+            <div class="rank-card glass-card" style="--rank-color: #93c5fd;" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Yeti</div>
+                <div class="rank-price">₹500</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Ice Walk</li>
+                    <li><i class="fas fa-check"></i> Yeti Pet</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="rank-card glass-card" style="--rank-color: #fb923c;" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Phoenix</div>
+                <div class="rank-price">₹600</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> Fire Immunity</li>
+                    <li><i class="fas fa-check"></i> Phoenix Mount</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+
+            <div class="rank-card glass-card" style="--rank-color: #f87171;" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-scale="1.05">
+                <div class="rank-name">Dragon</div>
+                <div class="rank-price">₹700</div>
+                <ul class="rank-perks">
+                    <li><i class="fas fa-check"></i> All Previous Perks</li>
+                    <li><i class="fas fa-check"></i> Dragon Wings</li>
+                    <li><i class="fas fa-check"></i> Admin Recognition</li>
+                </ul>
+                <button class="btn-buy">Purchase <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="glass-footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <div class="logo">
+                    <img src="file_000000009b90722fa79dd8e5c9b6238f.png" alt="Aurora Logo">
+                    <span>AURORA</span>
+                </div>
+                <p>The premium Minecraft experience. Join thousands of players in a dynamic, ever-evolving world.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="https://discord.gg/tnDdRcDRU6" target="_blank"><i class="fab fa-discord"></i> Discord</a>
+                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Server Rules</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aurora SMP. All rights reserved. Not affiliated with Mojang AB.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
